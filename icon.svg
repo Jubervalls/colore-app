@@ -1,16 +1,32 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <!-- Tintureco: a gotinha de tinta. tools/loja/icones.mjs gera todos os PNG a partir deste arquivo
+       (o grupo "fundo" ocupa o quadro todo; o grupo "gota" é encolhido nos ícones adaptáveis). -->
   <defs>
     <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#7c5cff"/>
       <stop offset=".55" stop-color="#ff5ca8"/>
       <stop offset="1" stop-color="#ffb13d"/>
     </linearGradient>
+    <clipPath id="f"><rect width="512" height="512" rx="116"/></clipPath>
+    <clipPath id="c"><path d="M256 64 C256 64 116 224 116 322 a140 140 0 0 0 280 0 C396 224 256 64 256 64Z"/></clipPath>
   </defs>
-  <rect width="512" height="512" rx="116" fill="url(#g)"/>
-  <circle cx="400" cy="108" r="130" fill="#fff" opacity=".12"/>
-  <path d="M256 84 C256 84 128 230 128 318 a128 128 0 0 0 256 0 C384 230 256 84 256 84Z" fill="#fff"/>
-  <circle cx="212" cy="336" r="30" fill="#ff5ca8"/>
-  <circle cx="276" cy="290" r="30" fill="#ffb13d"/>
-  <circle cx="296" cy="370" r="30" fill="#7c5cff"/>
-  <path d="M190 250 q10 -40 40 -70" stroke="#e9e3ff" stroke-width="18" stroke-linecap="round" fill="none"/>
+  <g id="fundo">
+    <rect width="512" height="512" rx="116" fill="url(#g)"/>
+    <circle cx="400" cy="108" r="130" fill="#fff" opacity=".12" clip-path="url(#f)"/>
+  </g>
+  <g id="gota">
+    <path d="M256 64 C256 64 116 224 116 322 a140 140 0 0 0 280 0 C396 224 256 64 256 64Z" fill="#fff"/>
+    <g clip-path="url(#c)">
+      <path d="M100 60 H412 V214 q-22 0 -26 24 q-4 34 -24 34 q-20 0 -22 -40 q-2 -22 -24 -22 q-22 0 -24 50 q-2 28 -26 28 q-24 0 -26 -36 q-2 -26 -24 -26 q-22 0 -24 30 q-2 22 -22 22 q-20 0 -22 -30 V60Z" fill="#ff5ca8"/>
+      <path d="M100 60 H412 V160 q-30 6 -60 0 q-40 -8 -80 0 q-40 8 -80 0 q-40 -8 -72 0Z" fill="#ffb13d"/>
+      <path d="M100 60 H412 V112 q-40 10 -80 0 q-40 -10 -80 0 q-40 10 -80 0 q-40 -10 -72 0Z" fill="#7c5cff"/>
+    </g>
+    <ellipse cx="208" cy="322" rx="23" ry="29" fill="#2a2440"/>
+    <ellipse cx="304" cy="322" rx="23" ry="29" fill="#2a2440"/>
+    <circle cx="216" cy="310" r="8" fill="#fff"/>
+    <circle cx="312" cy="310" r="8" fill="#fff"/>
+    <ellipse cx="174" cy="368" rx="22" ry="13" fill="#ff7eb6" opacity=".75"/>
+    <ellipse cx="338" cy="368" rx="22" ry="13" fill="#ff7eb6" opacity=".75"/>
+    <path d="M226 372 q30 30 60 0" stroke="#2a2440" stroke-width="11" stroke-linecap="round" fill="none"/>
+  </g>
 </svg>
